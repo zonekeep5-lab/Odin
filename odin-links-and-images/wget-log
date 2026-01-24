@@ -1,0 +1,15 @@
+--2026-01-22 18:48:57--  https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.3J2q-ML2eSU3xPhgV4ez0AHaE8%3Fpid%3DApi
+Resolving www.startpage.com (www.startpage.com)... 67.63.60.232
+Connecting to www.startpage.com (www.startpage.com)|67.63.60.232|:443... connected.
+HTTP request sent, awaiting response... 303 See Other
+Location: https://www.startpage.com/notfound/ [following]
+--2026-01-22 18:48:58--  https://www.startpage.com/notfound/
+Reusing existing connection to www.startpage.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 64299 (63K) [text/html]
+Saving to: ‘proxy-image?piurl=https:%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.3J2q-ML2eSU3xPhgV4ez0AHaE8?pid=Api’
+
+                 proxy-image?piur   0%[                                                             ]       0  --.-KB/s                               proxy-image?piurl  56%[=================================>                           ]  35.51K   100KB/s               proxy-image?piurl=https:%2F%2Ftse 100%[============================================================>]  62.79K   147KB/s    in 0.4s    
+
+2026-01-22 18:48:59 (147 KB/s) - ‘proxy-image?piurl=https:%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.3J2q-ML2eSU3xPhgV4ez0AHaE8?pid=Api’ saved [64299/64299]
+
